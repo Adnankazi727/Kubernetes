@@ -1,0 +1,42 @@
+## Kubernetes - container orchestration tool {Google} 
+
+container engine 
+
+## Document web - Kubernetes.io
+
+Kbernetes Architecture [Multi-Node Cluster]
+
+Kubernetes master node [Control Plane]
+Slave Node [Worker Node]
+
+**CONTROL PLANE**
+API SERVER - Resposibale for communication  
+ETCD - Its Act as a DataBase all they information Store in the ETCD 
+SCHEDULER - Scheduler send msg to they Kubelet to create they container or Pods 
+CONTROLLER MANAGER - Manage they actual status or decisior statue
+
+** WORKER NODE -01 **
+- Kubelet - Responsible to create the Container in side they POD
+- Kubeproxy - inside the container all the networking happen thore Kubeproxy
+- Container Engine - Responsibale to create the Container 
+- Pods - are Rapper around they conatiner 
+
+** WORKER NODE -02 **
+- Kubelet - Responsible to create the Container in side they POD
+- Kubeproxy - inside the container all the networking happen thore Kubeproxy
+- Container Engine - Responsibale to create the Container 
+- Pods - are Rapper around they conatiner
+
+
+*******************
+## Type of Kubernetes Provider ....
+Minikube - single node cluster (dev,localmachines)
+KIND - MultiNode Cluster
+KubeAdm - Cluster
+EKS - Elastic Kubernetes Services
+AKS - Azure Kuberntes Service
+GKS - Google Kubernetes Engine
+
+
+
+
