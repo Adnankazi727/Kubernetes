@@ -1,0 +1,86 @@
+## Kubernetes - container orchestration tool {Google} 
+
+container engine 
+
+## Document web - Kubernetes.io
+
+Kbernetes Architecture [Multi-Node Cluster]
+
+Kubernetes master node [Control Plane]
+Slave Node [Worker Node]
+
+**CONTROL PLANE**
+API SERVER - Responsible for communication  
+ETCD - Its Act as a DataBase all they information Store in the ETCD 
+SCHEDULER - Scheduler send msg to they Kubelet to create they container or Pods 
+CONTROLLER MANAGER - Manage they actual status or decisior statue
+
+** WORKER NODE -01 **
+- Kubelet - Responsible to create the Container inside the POD
+- Kubeproxy - inside the container all the networking happen thore Kubeproxy
+- Container Engine - Responsibale to create the Container 
+- Pods - are Rapper around they conatiner 
+
+** WORKER NODE -02 **
+- Kubelet - Responsible for creating the Container inside the POD
+- Kubeproxy - inside the container, all the networking happens through Kubeproxy
+- Container Engine - Responsible for creating the Container 
+- Pods - are Rapper around their container
+
+
+*******************
+## Type of Kubernetes Provider ....
+Minikube - single node cluster (dev,localmachines)
+KIND - MultiNode Cluster
+KubeAdm - Cluster
+EKS - Elastic Kubernetes Services
+AKS - Azure Kubernetes Service
+GKS - Google Kubernetes Engine
+
+### Kubernetes Cluster Methods
+- minikube (EC2)
+- kind (EC2)
+- kubeadm (ec2)
+- eks 
+- gke
+- aks 
+....
+
+### Deploy a Kubernetes cluster using EKS
+- EKS is a managed Kubernetes service. AWS itself will handle administration.
+-- Steps to create Cluster:
+1. Create Cluster Role 
+2. Networking
+3. Create Cluster
+
+** Steps to create NodeGroup
+1. Create Node (EC2) Role
+2. Select Node AMI Type
+3. Instance Type 
+4. Auto Scaling
+5. Networking
+
+
+- kubectl - CLI for kubernetes
+- aws eks update-kubeconfiq --region us-west-1 --name <.cluster name.>
+- kubectl cluster-info ( to check the connection )
+- kubectl get nodes ( to get nodes info )
+- kubectl run my-pod --image=nginx  (to create the POD)
+- kubectl get pods -o wide ( to get more details of the pod )
+- kubectl expose pod my-pod -type NodePort --port 80
+- kubectl get service (to list all the services)
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
