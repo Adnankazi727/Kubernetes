@@ -69,7 +69,7 @@ GKS - Google Kubernetes Engine
 - kubectl get pods -o wide ( to get more details of the pod )
 - kubectl expose pod my-pod -type NodePort --port 80
 - kubectl get service (to list all the services)
-- 
+- kubectl delete pod my-pod (to delete pod)
 
 
 
