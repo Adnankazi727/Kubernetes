@@ -12,8 +12,8 @@ Slave Node [Worker Node]
 **CONTROL PLANE**
 API SERVER - Responsible for communication  
 ETCD - Its Act as a DataBase all they information Store in the ETCD 
-SCHEDULER - Scheduler send msg to they Kubelet to create they container or Pods 
-CONTROLLER MANAGER - Manage they actual status or decisior statue
+SCHEDULER - Scheduler send msg to they Kubelet to create the container or Pods 
+CONTROLLER MANAGER - Manage their actual status or decision status
 
 ** WORKER NODE -01 **
 - Kubelet - Responsible to create the Container inside the POD
@@ -45,6 +45,27 @@ GKS - Google Kubernetes Engine
 - gke
 - aks 
 ....
+##########################
+
+### Steps to Add Node Group ***
+
+1. ** Create an IAM Role for the Node Group ***
+ - Assign permission for EC2 instance to join the cluster 
+ - EKSCNI , EKSWORKERNODE, EKSCLUSTER , CONTAINER-READ-ONLY
+
+2. ** SELECT NODE AMI TYPE ***
+  - Choose the appropriate Amazon Machine Image (AMI) for your worker nodes.
+
+3. ## CHOOSE INSATNCRE TYPE ***
+  - Select the EC2 instance type based on your workload requirements.
+
+4. ## CONFIGURE AUTO SCALING ***
+  - Set the Desired, Minimum, and Maximum number of Nodes.
+
+5. ## CONFIGURE NETWORKING @***
+  - Attach the node group to the appropriate subnets and security group.
+
+************************
 
 ### Deploy a Kubernetes cluster using EKS
 - EKS is a managed Kubernetes service. AWS itself will handle administration.
@@ -60,6 +81,8 @@ GKS - Google Kubernetes Engine
 4. Auto Scaling
 5. Networking
 
+******************
+####  COMMAND OF THE KUBERNETES...
 
 - kubectl - CLI for kubernetes
 - aws eks update-kubeconfiq --region us-west-1 --name <.cluster name.>
@@ -71,10 +94,26 @@ GKS - Google Kubernetes Engine
 - kubectl get service (to list all the services)
 - kubectl delete pod my-pod (to delete pod)
 
+************************
+*IN POD, there are two types of containers 
+1. main Container 
+2. side-car container 
+
+*POD IP is accessible only from the cluster. Dynamic.
+*Service - Expose Application outside the cluster. Static IP
+ 1. Cluster - IP
+ 2. NodePort
+ 3. LoadBalancer
 
 
 
 
+------------=-=-=-=----------------
+Drew:
+
+POD <---- ClusterIP / 172.17.128.12 <-------- NodePort ( NodeIP ) <---------- LoadBalancer 
+
+*************************************
 
 
 
