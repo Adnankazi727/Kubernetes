@@ -26,8 +26,54 @@ CONTROLLER MANAGER - Manage their actual status or decision status
 - Kubeproxy - inside the container, all the networking happens through Kubeproxy
 - Container Engine - Responsible for creating the Container 
 - Pods - are Rapper around their container
+****************************************
+### Kubernetes Objects...
 
+ - POD - Wrapper around the container. Smallest manageble unit of the kubernetes.
+ - Service - Expose application outside the cluster.
+ - NameSpace - to Segregate the objects
+ - Replication Controller - Manage replicas of the POD 
+ - Replica Set - Manage replicas of the POD 
+ - Deployment - Manage replicas of the POD and Deployment of the replicas.
+ - Stateful Set - Manage replicas of the stateful POD
+ - Daemon Set - Manage PODs creation on every node 
+ - PV and PVC - For persistent Data
+ - Secret and configMaps - To store variables and credentials
+ - Ingress _ Routing 
 
+*********************************
+* Manifest File : Configuration file of Kubernetes Object.. ( YAML - File )
+
+yaml 
+# Key: value 
+# value types / Data type 
+# string,
+# name: "adnan kazi"
+# number, 
+# mobile: 7750820753
+# boolean,
+# trainer: True 
+# list,
+# fruit: ["banana", "mango","apple"]
+# map/dictionary,
+# address: {city: Pune, state: Maharashtra, country: India}
+## YAML is indentation specific language 
+# start with ---, end with ...
+
+## Sample of YAML File ##
+apiVersion: v1
+kind: Pod 
+metadata:
+  name: my-app
+  lables:
+    env: dev
+    app: cbz-app
+spec:
+  conatiner: 
+   - name: my-container
+     image: httpd 
+     ports: 
+      - containerPort: 80
 *******************
 ## Type of Kubernetes Provider ....
 Minikube - single node cluster (dev,localmachines)
@@ -85,7 +131,7 @@ GKS - Google Kubernetes Engine
 ####  COMMAND OF THE KUBERNETES...
 
 - kubectl - CLI for kubernetes
-- aws eks update-kubeconfiq --region us-west-1 --name <.cluster name.>
+- aws eks update-kubeconfig --region us-west-1 --name <.cluster name.>
 - kubectl cluster-info ( to check the connection )
 - kubectl get nodes ( to get nodes info )
 - kubectl run my-pod --image=nginx  (to create the POD)
@@ -93,6 +139,15 @@ GKS - Google Kubernetes Engine
 - kubectl expose pod my-pod -type NodePort --port 80
 - kubectl get service (to list all the services)
 - kubectl delete pod my-pod (to delete pod)
+- kubectl expose pod my-pod --name my-clusterip-service --type=ClusterIP --port=80 (TO create the clusterip service commond)
+- kubectl expose pod my-pod --type NodePort --port 80 --name my-np-service (TO create the NodePort Service command)
+- kubectl expose pod my-pod --type LoadBalancer --port 80 --name my-lb-service ( TO Create the LoadBalancer service Command)
+- kubectl api-resource 
+- kubectl run pod --image=httpd -n dev (TO create in NameSpace)
+- kubectl apply -f pod.yaml (To apply yaml file)
+- 
+
+
 
 ************************
 *IN POD, there are two types of containers 
@@ -114,6 +169,11 @@ Drew:
 POD <---- ClusterIP / 172.17.128.12 <-------- NodePort ( NodeIP ) <---------- LoadBalancer 
 
 *************************************
+Intra POD COmmunication : localhost 
+Inter POD COmmunication : communicat with other container in deffrent cluster 
+
+***********************
+### NameSpace - TO Seprately manage resorce..
 
 
 
