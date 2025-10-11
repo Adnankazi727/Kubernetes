@@ -1,12 +1,14 @@
 ### Kubernetes Objects...
 
- - POD - Wrapper around the container. Smallest manageble unit of the kubernetes.
+ - POD - Wrapper around the container. The smallest manageable unit of Kubernetes.
  - Service - Expose application outside the cluster.
  - NameSpace - to Segregate the objects
  - Replication Controller - Manage replicas of the POD 
  - Replica Set - Manage replicas of the POD 
- - Deployment - Manage replicas of the POD and Deployment of the replicas.
+ - Deployment - Manage replicas of the POD and the Deployment of the replicas.
  - Stateful Set - Manage replicas of the stateful POD
+  ( Stateful-Set  &  Stateless-Set )
+
  - Daemon Set - Manage PODs creation on every node 
  - PV and PVC - For persistent Data
  - Secret and configMaps - To store variables and credentials
