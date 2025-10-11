@@ -1,1 +1,22 @@
+####  COMMAND OF THE KUBERNETES...
 
+- kubectl - CLI for kubernetes
+- aws eks update-kubeconfig --region us-west-1 --name <.cluster name.>
+- kubectl cluster-info ( to check the connection )
+- kubectl get nodes ( to get nodes info )
+- kubectl run my-pod --image=nginx  (to create the POD)
+- kubectl get pods -o wide ( to get more details of the pod )
+- kubectl expose pod my-pod -type NodePort --port 80
+- kubectl get service (to list all the services)
+- kubectl delete pod my-pod (to delete pod)
+- kubectl expose pod my-pod --name my-clusterip-service --type=ClusterIP --port=80 (TO create the clusterip service commond)
+- kubectl expose pod my-pod --type NodePort --port 80 --name my-np-service (TO create the NodePort Service command)
+- kubectl expose pod my-pod --type LoadBalancer --port 80 --name my-lb-service ( TO Create the LoadBalancer service Command)
+- kubectl api-resource 
+- kubectl run pod --image=httpd -n dev (TO create in NameSpace)
+- kubectl apply -f pod.yaml (To apply the YAML file)
+- kubectl describe pod [OBJECT] [OBJECT_NAME] ( To get detailed information of the replication controller info )
+- kubectl get rc ( To get Replication Controller info )
+- kubectl logs pod-name -c container-name 
+- kubectl scale [rc/rs/deploy] rc-name --replicas [No] #.. ( To manage scale of rc/rs )
+- 
