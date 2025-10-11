@@ -27,21 +27,7 @@ CONTROLLER MANAGER - Manage their actual status or decision status
 - Container Engine - Responsible for creating the Container 
 - Pods - are Rapper around their container
 ****************************************
-### Kubernetes Objects...
 
- - POD - Wrapper around the container. Smallest manageble unit of the kubernetes.
- - Service - Expose application outside the cluster.
- - NameSpace - to Segregate the objects
- - Replication Controller - Manage replicas of the POD 
- - Replica Set - Manage replicas of the POD 
- - Deployment - Manage replicas of the POD and Deployment of the replicas.
- - Stateful Set - Manage replicas of the stateful POD
- - Daemon Set - Manage PODs creation on every node 
- - PV and PVC - For persistent Data
- - Secret and configMaps - To store variables and credentials
- - Ingress _ Routing 
-
-*********************************
 * Manifest File : Configuration file of Kubernetes Object.. ( YAML - File )
 
 yaml 
