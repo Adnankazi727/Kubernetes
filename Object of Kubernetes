@@ -10,6 +10,8 @@
   ( Stateful-Set  &  Stateless-Set )
 
  - Daemon Set - Manage PODs creation on every node 
+  ( Make sure to run the POD on every Node )
+
  - PV and PVC - For persistent Data
  - Secret and configMaps - To store variables and credentials
  - Ingress _ Routing 
