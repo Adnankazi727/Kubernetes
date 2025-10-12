@@ -15,3 +15,17 @@
  - PV and PVC - For persistent Data
  - Secret and configMaps - To store variables and credentials
  - Ingress _ Routing 
+
+
+* ConfigMaps: 
+   - To store variable and its values. Text Format.
+
+* Secrets: 
+   - To store password & credentials. in Encrypted Format.
+
+
+
+
+
+
+
