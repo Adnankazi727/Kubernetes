@@ -19,3 +19,6 @@ Pre-request:-
       - attach volume to temp-instance 
       - format usomg ext4: mkfs -t ext4 /dev/xvdf
       - deattached from temp-instance
+- Step 3. Create PV
+- Step 4. Create PVC
+- Step 5. Create POD
