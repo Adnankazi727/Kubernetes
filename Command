@@ -19,4 +19,5 @@
 - kubectl get rc ( To get Replication Controller info )
 - kubectl logs pod-name -c container-name 
 - kubectl scale [rc/rs/deploy] rc-name --replicas [No] #.. ( To manage scale of rc/rs )
+- kubectl get nodes --show-labels (TO CHECK THE LABLES)
 - 
