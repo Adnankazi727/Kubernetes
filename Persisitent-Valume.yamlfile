@@ -8,7 +8,7 @@ spec:
  capacity: 
    storage: 5Gi
  volumeMode: Filesystem
- accessMode: 
+ accessModes: 
    - ReadWriteOnce
 persistentVolumeReclaimPolicy: Retain
 storageClassName: manual
