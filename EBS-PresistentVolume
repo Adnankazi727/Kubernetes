@@ -1,0 +1,21 @@
+# Steps for Practical on EBS backend Persitent Volme...
+
+Pre-request:-
+1. EKS Cluster / Cluster inside AWS
+2. Authorization to use EKS, EBS
+
+
+## Steps to Configure Cluster to use EBS :-
+- Step 1. Permission to acess EBS from Node.
+    NodeGroup ---> NodeRole
+- Step 2. Create NodeGroup
+- Step 3. Add-on EBS-CSI-DRIVER using console
+- Step 4. Check EBS-CSI-DRIVER installed and the command is - [ kubectl get pod -n kube-system | grep ebs ]
+
+## Step To use EBS volume with PV :-
+- Step 1. Create EBS volume using Console
+- Step 2. Format volume with FileSystem EXT4 
+      - Launch temp ec2 instance in same az as volume 
+      - attach volume to temp-instance 
+      - format usomg ext4: mkfs -t ext4 /dev/xvdf
+      - deattached from temp-instance
