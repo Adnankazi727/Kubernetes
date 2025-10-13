@@ -20,3 +20,12 @@ nodeAffinity:
       - matchExpressions:
         - {Key: kubernetes.io/hostname, operator: In, values: ["controlplane"]}
         
+*********************************************************
+
+####### To Attach the EBS Driver Format:
+csi:
+  driver: ebs.csi.aws.com
+  volumeHandle: "volume-id"
+  fsType: ext4
+  volumeAttribute: 
+     storage.kubernetes.io/csiProvisionerIdentity: static 
