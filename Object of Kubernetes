@@ -13,15 +13,18 @@
   ( Make sure to run the POD on every Node )
 
  - PV and PVC - For persistent Data
+ * PV - (Persistent Valume) = Kunernetes is object of kubernetes. Represents the backend storage inside Kubernetes.
+ * PVC - (Presistent Valume Clim) = is Object of kubernetes. It acts as a mediator between PV and POD. It's a claim space form PV and mounts on the POD. Namespace
+
  - Secret and configMaps - To store variables and credentials
  - Ingress _ Routing 
 
 
 * ConfigMaps: 
-   - To store variable and its values. Text Format.
+   - To store a variable and its values. Text Format.
 
 * Secrets: 
-   - To store password & credentials. in Encrypted Format.
+   - To store passwords & credentials. in Encrypted Format.
 
 
 
