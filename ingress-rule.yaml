@@ -1,0 +1,25 @@
+apiVersion: networking.k8s.io/v1
+kind: ingress
+metadata:
+  name: my-ing
+spec:
+  rules: 
+  - http:
+     paths:
+     - path: /cloth
+       pathType: Prefix
+         backend:
+           service: 
+             name: cloth-app-service
+             port:
+               number: 80
+          - path: /mobile
+            pathType: Prefic
+            backend: 
+              service: 
+                name: mobile-app-service
+                port: 
+                  number: 80
+
+                  
+            host: domianname 
