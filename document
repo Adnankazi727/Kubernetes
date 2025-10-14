@@ -159,7 +159,13 @@ Intra POD COmmunication : localhost
 Inter POD COmmunication : communicat with other container in deffrent cluster 
 
 ***********************
-### NameSpace - TO Seprately manage resorce..
+## AutoScaling - scaling of resources automatically on the basis of some conditions.
+
+## Instance / Pods ?
+- Horizontal pod autoscaling - number of pods CPUUtilization (HPA)
+- Vertical pod Autoscaling - pods size (VPA) - 3rdparty.
+- Cluster Autoscaling - node atoscalingn (AWS-Autoscaling)
+
 
 
 
