@@ -11,7 +11,7 @@ spec:
       port: 
        - containerPort: 80
       resources:
-        request:
+        requests:
           cpu: 100m
           memory: 200M
         limits: 
