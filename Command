@@ -21,4 +21,7 @@
 - kubectl scale [rc/rs/deploy] rc-name --replicas [No] #.. ( To manage scale of rc/rs )
 - kubectl get nodes --show-labels (TO CHECK THE LABLES)
 - kubectl top pods -- To check the resource utilized by the pods.
+- kubectl get ns 
+- kubectl get pods -n ingress-nginx (TO list the ingress controller service)
+- kubectl get svc -n ingree-nginx (TO list the svc )
 - 
