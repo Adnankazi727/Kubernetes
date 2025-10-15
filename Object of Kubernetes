@@ -1,5 +1,20 @@
 ### Kubernetes Objects...
 
+*** Total Object:
+1. POD
+2. Service 
+3. NAMESPACE
+4. REPLICATION CONTROLLER
+5. REPLICA-SET
+6. DEPLOYMENT
+7. STATEFUL-SET
+8. DAEMONSET
+9. CONFIGMAP
+10. SECRETS
+11. PV AND PVC
+12. INGRESS 
+13. HPA - Horizontal POD AutoScaling 
+
  - POD - Wrapper around the container. The smallest manageable unit of Kubernetes.
  - Service - Expose application outside the cluster.
  - NameSpace - to Segregate the objects
