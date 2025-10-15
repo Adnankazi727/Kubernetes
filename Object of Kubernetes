@@ -15,6 +15,8 @@
 12. INGRESS 
 13. HPA - Horizontal POD AutoScaling 
 
+*****************************************
+
  - POD - Wrapper around the container. The smallest manageable unit of Kubernetes.
  - Service - Expose application outside the cluster.
  - NameSpace - to Segregate the objects
